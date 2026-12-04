@@ -5,20 +5,14 @@ import About from './About';
 import Services from './Services';
 import Testimonials from './Testimonials';
 import Contact from './Contact';
-import { useOutletContext } from 'react-router-dom';
-
-interface ContextType {
-    scrollToSection: (id: string) => void;
-}
 
 const Home: React.FC = () => {
-    const { scrollToSection } = useOutletContext<ContextType>();
     return (
         <>
-            <Hero scrollToSection={scrollToSection} />
-            <About />
+            <Hero />
             <Portfolio />
-            <Services scrollToSection={scrollToSection} />
+            <About />
+            <Services />
             <Testimonials />
             <Contact />
         </>

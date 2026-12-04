@@ -8,12 +8,12 @@
 
 /* Custom Properties */
 :root {
-    --color-gold: #f59e0b;
-    --color-gold-light: #fbbf24;
-    --color-gold-dark: #d97706;
-    --color-surface: #0a0a0f;
-    --color-surface-elevated: #13111c;
-    --color-surface-card: #1e1b2e;
+    --color-gold: #dca592;
+    --color-gold-light: #e6bcad;
+    --color-gold-dark: #c6897b;
+    --color-surface: #241c1d;
+    --color-surface-elevated: #302426;
+    --color-surface-card: #453436;
     --scrollbar-width: 6px;
 }
 
@@ -66,7 +66,7 @@ body {
    TYPOGRAPHY ENHANCEMENTS
    ============================================ */
 .text-gradient-gold {
-    background: linear-gradient(135deg, #fcd34d, #f59e0b, #d97706);
+    background: linear-gradient(135deg, #efcebd, #dca592, #c6897b);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -80,7 +80,7 @@ body {
 }
 
 .text-gradient-hero {
-    background: linear-gradient(135deg, #ffffff 0%, #fbbf24 50%, #d97706 100%);
+    background: linear-gradient(135deg, #ffffff 0%, #e6bcad 50%, #c6897b 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -106,9 +106,9 @@ body {
 
 .glass-card:hover {
     background: rgba(30, 27, 46, 0.8);
-    border-color: rgba(245, 158, 11, 0.2);
-    box-shadow: 0 20px 60px rgba(245, 158, 11, 0.08),
-                0 0 0 1px rgba(245, 158, 11, 0.1);
+    border-color: rgba(220, 165, 146, 0.2);
+    box-shadow: 0 20px 60px rgba(220, 165, 146, 0.08),
+                0 0 0 1px rgba(220, 165, 146, 0.1);
     transform: translateY(-4px);
 }
 
@@ -160,19 +160,19 @@ body {
    GLOW EFFECTS
    ============================================ */
 .glow-gold {
-    box-shadow: 0 0 20px rgba(245, 158, 11, 0.15),
-                0 0 60px rgba(245, 158, 11, 0.05);
+    box-shadow: 0 0 20px rgba(220, 165, 146, 0.15),
+                0 0 60px rgba(220, 165, 146, 0.05);
 }
 
 .glow-gold-strong {
-    box-shadow: 0 0 30px rgba(245, 158, 11, 0.3),
-                0 0 80px rgba(245, 158, 11, 0.1),
-                inset 0 0 30px rgba(245, 158, 11, 0.05);
+    box-shadow: 0 0 30px rgba(220, 165, 146, 0.3),
+                0 0 80px rgba(220, 165, 146, 0.1),
+                inset 0 0 30px rgba(220, 165, 146, 0.05);
 }
 
 .glow-text-gold {
-    text-shadow: 0 0 20px rgba(245, 158, 11, 0.5),
-                 0 0 40px rgba(245, 158, 11, 0.2);
+    text-shadow: 0 0 20px rgba(220, 165, 146, 0.5),
+                 0 0 40px rgba(220, 165, 146, 0.2);
 }
 
 /* ============================================
@@ -184,7 +184,7 @@ body {
     align-items: center;
     justify-content: center;
     padding: 16px 40px;
-    background: linear-gradient(135deg, #f59e0b, #d97706);
+    background: linear-gradient(135deg, #dca592, #c6897b);
     color: #000;
     font-weight: 700;
     font-size: 0.75rem;
@@ -193,7 +193,7 @@ body {
     border-radius: 0;
     overflow: hidden;
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-    box-shadow: 0 10px 30px rgba(245, 158, 11, 0.25);
+    box-shadow: 0 10px 30px rgba(220, 165, 146, 0.25);
 }
 
 .btn-premium::before {
@@ -212,7 +212,7 @@ body {
 }
 
 .btn-premium:hover {
-    box-shadow: 0 15px 40px rgba(245, 158, 11, 0.35);
+    box-shadow: 0 15px 40px rgba(220, 165, 146, 0.35);
     transform: translateY(-2px);
 }
 
@@ -235,7 +235,7 @@ body {
 .btn-outline:hover {
     border-color: var(--color-gold);
     color: var(--color-gold);
-    box-shadow: 0 0 30px rgba(245, 158, 11, 0.1);
+    box-shadow: 0 0 30px rgba(220, 165, 146, 0.1);
 }
 
 /* ============================================
@@ -350,7 +350,7 @@ body {
 .section-divider {
     position: relative;
     height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(245, 158, 11, 0.3), transparent);
+    background: linear-gradient(90deg, transparent, rgba(220, 165, 146, 0.3), transparent);
 }
 
 /* ============================================
@@ -374,7 +374,7 @@ body {
 
 .input-premium:focus {
     border-color: var(--color-gold);
-    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.1);
+    box-shadow: 0 0 0 3px rgba(220, 165, 146, 0.1);
     background: rgba(255, 255, 255, 0.05);
 }
 
@@ -437,12 +437,8 @@ button, a, [role="button"] {
 
 /* Landscape phone — reduce hero height so content fits */
 @media (max-height: 500px) and (orientation: landscape) {
-    section[id="home"] {
-        min-height: 100svh;
-    }
-    section[id="home"] h1 {
-        font-size: clamp(2.5rem, 8vw, 5rem) !important;
-    }
+
+
 }
 
 /* Fluid hero title — clamp between 2.5rem (mobile) and 9rem (desktop) */
@@ -476,8 +472,8 @@ button, a, [role="button"] {
    ============================================ */
 .grid-bg {
     background-image:
-        linear-gradient(rgba(245, 158, 11, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(245, 158, 11, 0.03) 1px, transparent 1px);
+        linear-gradient(rgba(220, 165, 146, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(220, 165, 146, 0.03) 1px, transparent 1px);
     background-size: 60px 60px;
 }
 

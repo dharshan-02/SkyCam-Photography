@@ -15,6 +15,7 @@ const categoryMeta: Record<string, { title: string; tagline: string; description
   baby:      { title: 'Baby & Kids', tagline: 'Pure Innocence',        description: 'Precious moments of childhood wonder — first smiles, first steps, first everything.',        emoji: '👶' },
   maternity: { title: 'Maternity',   tagline: 'Awaiting Miracles',     description: 'Celebrating the beautiful journey of motherhood with grace and artistic vision.',            emoji: '🌸' },
   couple:    { title: 'Couple',      tagline: 'Two Hearts, One Frame', description: 'Pre-wedding shoots, engagements, and love stories captured in their most natural form.',     emoji: '❤️' },
+  puberty: { title: 'Coming of age', tagline: 'Family celebrations', description: 'Portraits and ceremonies with family and friends.', emoji: '✦' },
   drone:     { title: 'Drone',       tagline: 'Above & Beyond',        description: 'Breathtaking aerial perspectives that transform every landscape into cinematic art.',          emoji: '🚁' },
   event:     { title: 'Events',      tagline: 'Every Milestone',       description: 'Birthdays, corporate events, celebrations — every occasion deserves a perfect frame.',        emoji: '🎉' },
 };
